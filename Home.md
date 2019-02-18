@@ -23,26 +23,26 @@ So after struggling through it for a few hours including going off and getting i
 
 2.5. Update the Duck DNS Add-on config so it looks like this:
 
-{
-  "lets_encrypt": {
-    "accept_terms": true,
-    "certfile": "fullchain.pem",
-    "keyfile": "privkey.pem"
-  },
-  "token": "<your token from step 2.3.>",
-  "domains": [
-    "<your subdomain from step 2.2.>.duckdns.org"
-  ],
-  "seconds": 300
-}
-2.6. Slide the sliders next to “Start on boot” and “Auto update” to the right.
+`{`
+  `"lets_encrypt": {`
+    `"accept_terms": true,`
+    `"certfile": "fullchain.pem",`
+    `"keyfile": "privkey.pem"`
+  `},`
+  `"token": "<your token from step 2.3.>",`
+  `"domains": [`
+    `"<your subdomain from step 2.2.>.duckdns.org"`
+  `],`
+  `"seconds": 300`
+`}`
+`2.6. `Slide the sliders next to “Start on boot” and “Auto update” to the right.
 
 2.7. In your configuration.yaml file, add or edit the http: section so that it looks similar:
 
-http:
-  base_url: https://<your subdomain from step 2.2.>.duckdns.org:8123
-  ssl_certificate: /ssl/fullchain.pem
-  ssl_key: /ssl/privkey.pem
+`http:`
+  `base_url: https://<your subdomain from step 2.2.>.duckdns.org:8123`
+  `ssl_certificate: /ssl/fullchain.pem`
+  `ssl_key: /ssl/privkey.pem`
 2.8. Add the following two entries into your configuration.yaml file:
 
 api:
